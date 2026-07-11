@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Controller - MVC Architecture Demonstration</title>
+</head>
+<body>
+
+    <header>
+        <h1>MVC Architecture Demonstration</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="model.html">Model</a> |
+        <a href="view.html">View</a> |
+        <a href="controller.html">Controller</a>
+    </nav>
+
+    <hr>
+
+    <main>
+        <h2>Controller</h2>
+        <p>
+            The Controller is the component of the MVC architecture that acts as an intermediary
+            between the Model and the View. It receives user input from the View, processes it,
+            interacts with the Model to update or retrieve data, and then selects the appropriate
+            View to display the result back to the user.
+        </p>
+
+        <h3>Responsibilities of the Controller</h3>
+        <ul>
+            <li>Receive and interpret user requests from the View</li>
+            <li>Invoke the appropriate operations on the Model</li>
+            <li>Select and update the View to display results</li>
+            <li>Manage the flow of the application</li>
+            <li>Keep the Model and View decoupled from each other</li>
+        </ul>
+
+        <h3>Sample Workflow: How a User Request Is Processed</h3>
+        <ol>
+            <li>The user interacts with the View, for example by submitting a login form.</li>
+            <li>The View sends the user's input (username and password) to the Controller.</li>
+            <li>The Controller validates the input and requests the Model to check the credentials.</li>
+            <li>The Model queries the data source and returns the result to the Controller.</li>
+            <li>The Controller processes the result and selects the appropriate View.</li>
+            <li>The View is updated and displayed to the user, for example the dashboard page or an error message.</li>
+        </ol>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 MVC Architecture Demonstration</p>
+    </footer>
+
+</body>
+</html>
